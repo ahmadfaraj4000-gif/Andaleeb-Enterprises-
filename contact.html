@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact | Andaleeb Enterprises, LLC</title>
+  <meta name="description" content="Contact Andaleeb Enterprises, LLC about available rentals in Hartford and Clinton, Connecticut.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="rentals.html">
+        <img src="assets/logo.png" alt="Andaleeb Properties - Est. 2016">
+      </a>
+      <nav class="links">
+        <a href="rentals.html">Rentals</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="contact-strip">
+    <div class="container contact-strip-inner">
+      <span>Leasing inquiries</span>
+      <div>
+        <a href="tel:+12037639699">(203) 763-9699</a>
+        <a href="mailto:acedevelopments10@gmail.com">acedevelopments10@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container contact-wrap">
+    <section class="contact-card">
+      <div class="eyebrow">Andaleeb Properties</div>
+      <h1>Tell us what space you’re interested in.</h1>
+      <p>Submit the form and Andaleeb Properties will follow up about availability, next steps, and showing options.</p>
+      <div class="contact-methods">
+        <a href="tel:+12037639699"><span>Call</span>(203) 763-9699</a>
+        <a href="mailto:acedevelopments10@gmail.com"><span>Email</span>acedevelopments10@gmail.com</a>
+      </div>
+      <p><strong>Tip:</strong> Include your move-in date or ideal opening date so the response can be more useful.</p>
+    </section>
+
+    <section class="form-card">
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label>Full Name<input name="name" autocomplete="name" required></label>
+        <label>Phone Number<input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>Email Address<input name="email" type="email" autocomplete="email" required></label>
+        <label>Property Interested In<select name="property" id="propertySelect" required><option value="">Select a property</option><option>1154-1170 Albany Ave - C8</option><option>9 Post Office Square</option><option>5 - 7 East Main Street - Office1</option><option>7 East Main Street</option><option>696-714 Albany Avenue - 696</option></select></label>
+        <label>Preferred Contact Method<select name="preferred_contact"><option>Phone</option><option>Email</option><option>Text Message</option></select></label>
+        <label>Desired Move-In / Start Date<input name="desired_date" type="date"></label>
+        <label>Monthly Budget<input name="monthly_budget" type="text" placeholder="$"></label>
+        <label>Best Time to Contact<select name="best_time"><option>Anytime</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></label>
+        <label class="full">Are you looking for residential or commercial space?<select name="space_type"><option>Residential</option><option>Commercial</option><option>Not sure yet</option></select></label>
+        <label class="full">Message<textarea name="message" placeholder="Tell us who will occupy the space, timing, questions, or showing availability."></textarea></label>
+        <input type="hidden" name="_subject" value="New rental inquiry - Andaleeb Properties">
+        <div class="full fine">Replace YOUR_FORM_ID in this file with the Formspree form ID before going live.</div>
+        <button class="btn full" type="submit">Request Information</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>Andaleeb Properties</strong><br><span>© 2026 Andaleeb Enterprises, LLC</span></div>
+      <div class="footer-contact">
+        <a href="tel:+12037639699">(203) 763-9699</a>
+        <a href="mailto:acedevelopments10@gmail.com">acedevelopments10@gmail.com</a>
+        <span>Hartford, CT · Clinton, CT</span>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
